@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="DoctorAppointment.API/DoctorAppointment.API.csproj" />
+  <Project Path="DoctorAppointment.Application/DoctorAppointment.Application.csproj" />
+  <Project Path="DoctorAppointment.Domain/DoctorAppointment.Domain.csproj" />
+  <Project Path="DoctorAppointment.Infrastructure/DoctorAppointment.Infrastructure.csproj" />
+</Solution>
