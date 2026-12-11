@@ -30,43 +30,6 @@ I was responsible for developing the **Doctor Management Module**, including:
 
 This project helped me strengthen my practical skills in **ASP.NET Core, database design, Clean Architecture, CQRS, API development, and team collaboration**.
 
----
-
-**Contributor:** Abdalmajeed Al-Baihasi  
-**Role:** .NET Backend Developer
-# CollabSpaceAI — Web Service
-
-CollabSpaceAI is a team collaboration and project management platform built with **ASP.NET Core Web API** and **Clean Architecture**.
-
-The platform supports project management, task tracking, team communication, meeting scheduling, and AI-assisted features.
-
-## Tech Stack
-
-- **Backend:** C#, ASP.NET Core Web API
-- **Database:** SQL Server, Entity Framework Core
-- **Architecture:** Clean Architecture (API, Application, Domain, Infrastructure)
-- **Patterns:** Repository Pattern, Unit of Work, Dependency Injection
-- **Tools:** Git, GitHub, Postman
-
-## Key Features
-
-- Project and team management
-- Task tracking and collaboration
-- Meeting scheduling and participant invitations
-- Meeting rescheduling and cancellation
-- Meeting status management
-- AI-generated meeting summaries
-
-## My Contribution
-
-As part of the development team, I worked on the **Meetings Management Module**, implementing meeting scheduling, invitations, cancellation, rescheduling, status updates, and related RESTful APIs.
-
-I applied Clean Architecture, SOLID principles, Entity Framework Core, and Repository Pattern while collaborating through Git and GitHub.
-
-## Project Type
-
-Educational team project developed to gain practical experience in backend development, software architecture, and teamwork.
-
 ## Author
 
 **Abdalmajeed Al-Baihasi** — Junior .NET Backend Developer
